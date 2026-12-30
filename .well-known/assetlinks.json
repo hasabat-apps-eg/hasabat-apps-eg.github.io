@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "eg.hasabat.sooqmawashi",
+      "sha256_cert_fingerprints": [
+        "13:1B:A2:0E:90:06:52:DB:0C:E0:2F:B7:54:1B:A9:AE:F9:CE:B4:9B:97:34:30:C7:2D:B3:79:E9:65:4F:54:74"
+      ]
+    }
+  }
+]
