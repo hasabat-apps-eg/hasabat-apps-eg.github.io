@@ -1,12 +1,26 @@
 [
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "eg.hasabat.sooqmawashi",
-      "sha256_cert_fingerprints": [
-        "13:1B:A2:0E:90:06:52:DB:0C:E0:2F:B7:54:1B:A9:AE:F9:CE:B4:9B:97:34:30:C7:2D:B3:79:E9:65:4F:54:74"
-      ]
-    }
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "eg.hasabat.sooqmawashi",
+   "sha256_cert_fingerprints": [
+    "13:1B:A2:0E:90:06:52:DB:0C:E0:2F:B7:54:1B:A9:AE:F9:CE:B4:9B:97:34:30:C7:2D:B3:79:E9:65:4F:54:74"
+   ]
   }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.hasabatek.app",
+   "sha256_cert_fingerprints": [
+    "74:A3:58:E1:ED:F2:91:E7:07:46:FC:EA:42:72:5A:AA:B8:39:B4:89:52:60:EC:F2:77:F0:A7:84:C4:15:B8:FC"
+   ]
+  }
+ }
 ]
